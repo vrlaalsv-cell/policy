@@ -6,6 +6,14 @@
 
 ---
 
+## 2026-11-27
+
+### 11:51 — 시험 11개 더함(Codex 작성·돌연변이 확인) — 업데이트 중단 중이라 코드는 그대로
+- 남는 Codex 주간 한도로 시험이 적은 저장소에 핵심 기능 시험 쓰기(시험 파일만, 사이트·코드·배포는 그대로). 원문 `_문서/점검보고서/코덱스시험_20261127/원본/policy/`(C:/AI 아래).
+- `test/news_web.test.mjs`(기사 파일을 웹·배포용 두 곳에 · 옛 형식 읽기) · `tagkey.test.mjs`(발언 순서·띄어쓰기가 바뀌어도 판정 재사용 · 옛 순번 판정 연결) · `serve.test.mjs`(실제 HTTP 로 최신 기사 우선 · ETag 304 · 갱신 중복 409 · 실패 뒤 재시도, 스크립트 실행은 가짜) · `make_thumbs.test.mjs`(JPG 우선·최신 썸네일 재사용, convert 는 가짜).
+- `test/test_dashboard.py`(Playwright): 의원 카드 클릭 → 근거 발언 열고 닫기 · 갱신이 거절되면 '자동 갱신만 됩니다' 안내. 돌리기 `python -B -m pytest -p no:cacheprovider -q test/test_dashboard.py`.
+- 돌연변이 12개 전부 잡힘. `npm test` 41 통과 + 화면 2 통과. 찾은 버그 0.
+
 ## 2026-11-12
 
 ### 15:35 — 감사 지적 5건 고침 (Codex 고침 + Claude 검토·보정) — 11-08 '업데이트 중단'의 이번 한 번 예외
