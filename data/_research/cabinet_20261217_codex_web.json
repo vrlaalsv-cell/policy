@@ -1,0 +1,580 @@
+{
+ "changes": [
+  {
+   "pos": "교육부장관",
+   "prev": "최교진",
+   "new": "공석",
+   "status": "사직",
+   "date": "2026-11-22",
+   "newPrevRole": "해당 없음",
+   "scope": "11월 22일 사의 표명 및 면직안 재가. 12월 16일까지 공석 확인. 후임 지명은 확인 못함.",
+   "sources": [
+    {
+     "outlet": "연합뉴스",
+     "date": "2026-11-22",
+     "url": "https://www.yna.co.kr/view/AKR20261122024052001",
+     "title": "李대통령, 최교진 면직안 재가…靑 \"다음 인선 절차대로 진행\"(종합2보)"
+    },
+    {
+     "outlet": "MBC",
+     "date": "2026-11-22",
+     "url": "https://imnews.imbc.com/news/2026/politics/article/6867642_36912.html",
+     "title": "이 대통령, 최교진 면직안 신속 재가‥\"사실상 경질\""
+    },
+    {
+     "outlet": "더팩트",
+     "date": "2026-12-16",
+     "url": "https://m.tf.co.kr/read/life/2401806.htm",
+     "title": "교육부 장관 공석 한 달째…현안 수두룩한데 컨트롤타워 부재"
+    }
+   ]
+  },
+  {
+   "pos": "법무부장관",
+   "prev": "공석(전임 정성호)",
+   "new": "이용철",
+   "status": "임명완료",
+   "date": "2026-11-27",
+   "newPrevRole": "방위사업청장",
+   "scope": "11월 6일 지명, 11월 24일 인사청문회, 11월 27일 청문보고서 채택 및 임명안 재가, 11월 29일 재가 사실 발표. 별도 임명장 수여일은 확인 못함. 김승원은 9월 19일 후보직을 사퇴해 임명되지 않음.",
+   "sources": [
+    {
+     "outlet": "연합뉴스",
+     "date": "2026-11-06",
+     "url": "https://www.yna.co.kr/amp/view/AKR20261106130800001",
+     "title": "신임 법무장관에 이용철 방사청장 지명…靑 정무수석 최인호"
+    },
+    {
+     "outlet": "연합뉴스",
+     "date": "2026-11-29",
+     "url": "https://www.yna.co.kr/view/AKR20261129033400001",
+     "title": "李대통령, 이용철 임명안 재가…법무장관 공백 3개월여만 해소"
+    },
+    {
+     "outlet": "아시아경제",
+     "date": "2026-11-29",
+     "url": "https://view.asiae.co.kr/article/2026112914432258916",
+     "title": "이 대통령, 이용철 법무부 장관 임명 재가…3개월 만에 공백 해소"
+    },
+    {
+     "outlet": "서울신문",
+     "date": "2026-09-19",
+     "url": "https://www.seoul.co.kr/news/society/2026/09/19/20260919500012",
+     "title": "[속보] 김승원 법무부 장관 후보자 자진 사퇴"
+    }
+   ]
+  },
+  {
+   "pos": "외교부장관",
+   "prev": "조현",
+   "new": "임웅순",
+   "status": "임명완료",
+   "date": "2026-12-17",
+   "newPrevRole": "청와대 국가안보실 제2차장",
+   "scope": "11월 23일 지명, 12월 10일 청문회, 12월 16일 청문보고서 재송부 요청, 한국시간 12월 17일 임명안 재가. 페루 현지시간은 12월 16일. 조현은 12월 17일 이임. 별도 임명장 수여일은 확인 못함.",
+   "sources": [
+    {
+     "outlet": "청와대·대한민국 정책브리핑",
+     "date": "2026-11-23",
+     "url": "https://www.korea.kr/briefing/presidentView.do?newsId=148976320",
+     "title": "인선 관련 임광현 비서실장 브리핑"
+    },
+    {
+     "outlet": "연합뉴스",
+     "date": "2026-12-17",
+     "url": "https://www.yna.co.kr/amp/view/AKR20261217015100001",
+     "title": "李대통령, 임웅순 외교장관 임명안 재가…한미회담 참석할 듯"
+    },
+    {
+     "outlet": "YTN",
+     "date": "2026-12-17",
+     "url": "https://www.ytn.co.kr/_ln/0101_202612170701518844",
+     "title": "[속보] 이 대통령, 순방지에서 임웅순 외교부 장관 임명"
+    },
+    {
+     "outlet": "YTN",
+     "date": "2026-12-17",
+     "url": "https://www.ytn.co.kr/_ln/0101_202612171319184867",
+     "title": "조현 외교장관 이임식...\"외교관 사명감\" 당부"
+    }
+   ]
+  },
+  {
+   "pos": "통일부장관",
+   "prev": "정동영",
+   "new": "홍익표",
+   "status": "청문중",
+   "date": "확인 못함",
+   "newPrevRole": "전 청와대 정무수석비서관",
+   "scope": "11월 23일 지명, 12월 14일 인사청문회 파행, 12월 16일 청문보고서 재송부 요청. 재송부 기한은 12월 18일. 12월 17일까지 임명 재가 및 정동영 이임은 확인 못함.",
+   "sources": [
+    {
+     "outlet": "청와대·대한민국 정책브리핑",
+     "date": "2026-11-23",
+     "url": "https://www.korea.kr/briefing/presidentView.do?newsId=148976320",
+     "title": "인선 관련 임광현 비서실장 브리핑"
+    },
+    {
+     "outlet": "연합뉴스",
+     "date": "2026-11-23",
+     "url": "https://www.yna.co.kr/view/AKR20261123127000001",
+     "title": "[프로필] 홍익표 통일장관 후보자…정무감각 갖춘 통일외교 정책통"
+    },
+    {
+     "outlet": "연합뉴스",
+     "date": "2026-12-14",
+     "url": "https://www.yna.co.kr/view/AKR20261214078751001",
+     "title": "여야 '한준호 임명'에 충돌…홍익표 청문회 3시간 질의끝 파행(종합)"
+    },
+    {
+     "outlet": "연합뉴스",
+     "date": "2026-12-16",
+     "url": "https://www.yna.co.kr/view/AKR20261216096351001",
+     "title": "李대통령, 康·任·洪 인사청문보고서 재송부 요청…임명 수순(종합)"
+    },
+    {
+     "outlet": "MBC",
+     "date": "2026-12-16",
+     "url": "https://imnews.imbc.com/news/2026/politics/article/10000973_36911.html",
+     "title": "[속보] 이 대통령, 강금실·임웅순·홍익표 청문보고서 재송부 요청"
+    }
+   ]
+  },
+  {
+   "pos": "행정안전부장관",
+   "prev": "윤호중",
+   "new": "한준호",
+   "status": "임명완료",
+   "date": "2026-12-14",
+   "newPrevRole": "더불어민주당 국회의원(재선)",
+   "scope": "11월 23일 지명, 12월 10일 청문회, 12월 14일 청문보고서 채택 및 임명안 재가. 윤호중은 12월 15일 이임. 별도 임명장 수여일은 확인 못함.",
+   "sources": [
+    {
+     "outlet": "청와대·대한민국 정책브리핑",
+     "date": "2026-11-23",
+     "url": "https://www.korea.kr/briefing/presidentView.do?newsId=148976320",
+     "title": "인선 관련 임광현 비서실장 브리핑"
+    },
+    {
+     "outlet": "연합뉴스",
+     "date": "2026-12-14",
+     "url": "https://www.yna.co.kr/view/AKR20261214107351001",
+     "title": "李대통령, 순방중 한준호 행안장관·강유정 문체장관 임명 재가(종합)"
+    },
+    {
+     "outlet": "MBC",
+     "date": "2026-12-14",
+     "url": "https://imnews.imbc.com/replay/2026/nw1400/article/10000399_36975.html",
+     "title": "이 대통령, 한준호·강유정 장관 임명안 재가"
+    },
+    {
+     "outlet": "연합뉴스",
+     "date": "2026-12-15",
+     "url": "https://www.yna.co.kr/view/AKR20261215063000530",
+     "title": "윤호중 행안장관 이임…\"행안부 든든한 응원군 될 것\""
+    }
+   ]
+  },
+  {
+   "pos": "문화체육관광부장관",
+   "prev": "최휘영",
+   "new": "강유정",
+   "status": "임명완료",
+   "date": "2026-12-14",
+   "newPrevRole": "청와대 대통령비서실 수석대변인",
+   "scope": "11월 23일 지명, 12월 11일 청문회, 12월 14일 청문보고서 채택 및 임명안 재가. 최휘영은 12월 14일 이임. 별도 임명장 수여일은 확인 못함.",
+   "sources": [
+    {
+     "outlet": "청와대·대한민국 정책브리핑",
+     "date": "2026-11-23",
+     "url": "https://www.korea.kr/briefing/presidentView.do?newsId=148976320",
+     "title": "인선 관련 임광현 비서실장 브리핑"
+    },
+    {
+     "outlet": "연합뉴스",
+     "date": "2026-12-14",
+     "url": "https://www.yna.co.kr/view/AKR20261214107351001",
+     "title": "李대통령, 순방중 한준호 행안장관·강유정 문체장관 임명 재가(종합)"
+    },
+    {
+     "outlet": "MBC",
+     "date": "2026-12-14",
+     "url": "https://imnews.imbc.com/replay/2026/nw1400/article/10000399_36975.html",
+     "title": "이 대통령, 한준호·강유정 장관 임명안 재가"
+    },
+    {
+     "outlet": "연합뉴스",
+     "date": "2026-12-14",
+     "url": "https://www.yna.co.kr/view/AKR20261214138400005",
+     "title": "최휘영 문체부 장관, 1년 5개월 만에 이임"
+    }
+   ]
+  }
+ ],
+ "unchanged": [
+  {
+   "pos": "국무총리",
+   "name": "한성숙",
+   "scope": "변동 없음 확인. 12월 16일 전사자 유해 합동봉안식 주관.",
+   "url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156794064"
+  },
+  {
+   "pos": "부총리 겸 재정경제부장관",
+   "name": "이형일",
+   "scope": "변동 없음 확인. 재정경제부 현직 부총리 약력에서 겸직 확인.",
+   "url": "https://mofe.go.kr/mi/mh/mhhis.do?menuNo=9020200"
+  },
+  {
+   "pos": "부총리 겸 과학기술정보통신부장관",
+   "name": "배경훈",
+   "scope": "변동 없음 확인. 12월 16일 겸직 명시 보도.",
+   "url": "https://www.newspim.com/news/view/20261216000719"
+  },
+  {
+   "pos": "국무조정실장",
+   "name": "임기근",
+   "scope": "변동 없음 확인. 12월 16일 국무조정실 보도자료.",
+   "url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156794086"
+  },
+  {
+   "pos": "국방부장관",
+   "name": "강신철",
+   "scope": "변동 없음 확인. 12월 16일 미국 방문 보도.",
+   "url": "https://www.yna.co.kr/view/AKR20261216038700504"
+  },
+  {
+   "pos": "국가보훈부장관",
+   "name": "권오을",
+   "scope": "변동 없음 확인. 12월 16일 합동봉안식 참석.",
+   "url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156794064"
+  },
+  {
+   "pos": "농림축산식품부장관",
+   "name": "송미령",
+   "scope": "변동 없음 확인. 12월 16일 발표된 17일까지의 국외출장 일정.",
+   "url": "https://files.newsis.com/view/NISX20261215_0003909263"
+  },
+  {
+   "pos": "산업통상부장관",
+   "name": "김정관",
+   "scope": "변동 없음 확인. 12월 17일 한미 통상 관련 보도.",
+   "url": "https://www.yna.co.kr/view/AKR20261217058000003"
+  },
+  {
+   "pos": "보건복지부장관",
+   "name": "정은경",
+   "scope": "변동 없음 확인. 12월 16일 행사 참석 보도.",
+   "url": "https://www.newspim.com/news/view/20261216000643"
+  },
+  {
+   "pos": "기후에너지환경부장관",
+   "name": "김성환",
+   "scope": "변동 없음 확인. 12월 16일 장관 일정.",
+   "url": "https://files.newsis.com/view/NISX20261215_0003909263"
+  },
+  {
+   "pos": "고용노동부장관",
+   "name": "김영훈",
+   "scope": "변동 없음 확인. 12월 16일 정년연장 관련 발언.",
+   "url": "https://www.yna.co.kr/view/AKR20261216045100530"
+  },
+  {
+   "pos": "성평등가족부장관",
+   "name": "원민경",
+   "scope": "변동 없음 확인. 12월 16일 원민경 장관의 유엔 여성차별철폐위원장 면담 확인. 용혜인은 조사 기간 이전인 9월 13일 후보직을 자진 사퇴해 임명되지 않음.",
+   "url": "https://www.yna.co.kr/view/AKR20261216172800530",
+   "additionalSources": [
+    {
+     "outlet": "연합뉴스",
+     "date": "2026-09-13",
+     "url": "https://www.yna.co.kr/view/AKR20260913023400001",
+     "title": "용혜인 성평등부 장관 후보자 자진 사퇴…지명 14일 만"
+    },
+    {
+     "outlet": "SBS",
+     "date": "2026-09-13",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008750812",
+     "title": "용혜인, 장관 후보자 자진 사퇴…지명 14일 만"
+    },
+    {
+     "outlet": "연합뉴스",
+     "date": "2026-10-01",
+     "url": "https://www.yna.co.kr/view/AKR20261001094600530",
+     "title": "원민경 성평등장관 유임 시사…\"靑서 '조직 잘 추슬러라' 당부\""
+    }
+   ]
+  },
+  {
+   "pos": "국토교통부장관",
+   "name": "홍지선",
+   "scope": "변동 없음 확인. 국토교통부 현직 장관 약력 및 12월 장관 동정.",
+   "url": "https://www.molit.go.kr/USR/WPGE0201/m_36400/DTL.jsp"
+  },
+  {
+   "pos": "해양수산부장관",
+   "name": "황종우",
+   "scope": "변동 없음 확인. 12월 16일 정책자문위원회 개최.",
+   "url": "https://www.cargotimes.net/news/articleView.html?idxno=85602"
+  },
+  {
+   "pos": "중소벤처기업부장관",
+   "name": "이소영",
+   "scope": "변동 없음 확인. 12월 16일 호남권 방문.",
+   "url": "https://www.yna.co.kr/view/AKR20261216029300030"
+  },
+  {
+   "pos": "기획예산처장관",
+   "name": "박홍근",
+   "scope": "변동 없음 확인. 12월 16일 장관 인터뷰.",
+   "url": "https://www.ytn.co.kr/_ln/0101_202612161908449070"
+  },
+  {
+   "pos": "대통령비서실장",
+   "name": "임광현",
+   "scope": "변동 없음 확인. 12월 14일 청와대 수석·보좌관 회의 주재 브리핑.",
+   "url": "https://m.korea.kr/briefing/presidentView.do?newsId=148977949"
+  },
+  {
+   "pos": "통상교섭본부장",
+   "name": "박정성",
+   "scope": "변동 없음 확인. 12월 16일 발표된 17일까지의 페루 출장 일정.",
+   "url": "https://files.newsis.com/view/NISX20261215_0003909263"
+  },
+  {
+   "pos": "금융위원장",
+   "name": "이억원",
+   "scope": "변동 없음 확인. 12월 16일 금융연구기관 간담회.",
+   "url": "https://www.yna.co.kr/view/AKR20261216158100002"
+  },
+  {
+   "pos": "금융위원회 부위원장",
+   "name": "신진창",
+   "scope": "변동 없음 확인. 12월 13~20일 주간 금융일정에 현직 부위원장으로 기재.",
+   "url": "https://web3.newspim.com/news/view/20261211001022"
+  },
+  {
+   "pos": "공정거래위원장",
+   "name": "주병기",
+   "scope": "변동 없음 확인. 12월 14일 공정위 보도자료에서 OECD 경쟁위원회 부의장 2년 연속 선출 확인.",
+   "url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156793574"
+  },
+  {
+   "pos": "원자력안전위원장",
+   "name": "최원호",
+   "scope": "변동 없음 확인. 12월 10일 제2026-20회 원자력안전위원회 개최 자료.",
+   "url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156793232"
+  },
+  {
+   "pos": "법제처장",
+   "name": "조원철",
+   "scope": "변동 없음 확인. 12월 15일 공개된 국방일보 인터뷰.",
+   "url": "https://kookbang.dema.mil.kr/newsWeb/20261216/4/ATCE_CTGR_0010010000/view.do"
+  },
+  {
+   "pos": "산림청장",
+   "name": "박은식",
+   "scope": "변동 없음 확인. 12월 16일 장성군 방제 현장 점검.",
+   "url": "https://www.woodkorea.co.kr/news/articleView.html?idxno=93238"
+  },
+  {
+   "pos": "기상청장",
+   "name": "이미선",
+   "scope": "변동 없음 확인. 기상청 청장 약력에 제17대 현직 청장으로 기재.",
+   "url": "https://testweather.kma.go.kr/kma/org/chief/about_02.jsp"
+  },
+  {
+   "pos": "새만금개발청장",
+   "name": "문성요",
+   "scope": "변동 없음 확인. 새만금개발청 공식 청장 인사말에서 제8대 청장으로 확인.",
+   "url": "https://saemangeum.go.kr/sda/content.do?key=2009074391683"
+  },
+  {
+   "pos": "국무1차장",
+   "name": "김영수",
+   "scope": "변동 없음 확인. 12월 16일 초안전사회 대책 관련 회의 주재.",
+   "url": "https://mobile.newsis.com/view/NISX20261216_0003912004"
+  },
+  {
+   "pos": "국무2차장",
+   "name": "김용수",
+   "scope": "변동 없음 확인. 12월 10일 제5차 주택 공급 정례 브리핑.",
+   "url": "https://www.newspim.com/news/view/20261210000967"
+  },
+  {
+   "pos": "재정경제부 제2차관",
+   "name": "허장",
+   "scope": "변동 없음 확인. 재정경제부 공식 약력에 2026년 2월부터 현재까지 제2차관으로 기재.",
+   "url": "https://mofe.go.kr/mi/vcmnstr/his.do"
+  },
+  {
+   "pos": "기후에너지환경부 제1차관",
+   "name": "금한승",
+   "scope": "변동 없음 확인. 12월 16일 호남권 반도체 산단 용수공급 현장점검 일정.",
+   "url": "https://files.newsis.com/view/NISX20261215_0003909996"
+  },
+  {
+   "pos": "기후에너지환경부 제2차관",
+   "name": "이호현",
+   "scope": "변동 없음 확인. 12월 16일 태양광 인버터산업 발전 협의체 참석 일정.",
+   "url": "https://files.newsis.com/view/NISX20261215_0003909996"
+  },
+  {
+   "pos": "외교부 제1차관",
+   "name": "박윤주",
+   "scope": "변동 없음 확인. 12월 9일 외교부 공식 면담 자료. 이후 별도 교체 발표는 못 봤다.",
+   "url": "https://www.mofa.go.kr/www/brd/m_4076/view.do?page=1&seq=372628"
+  },
+  {
+   "pos": "행정안전부 차관",
+   "name": "김민재",
+   "scope": "변동 없음 확인. 12월 14일 행정안전부 보도자료.",
+   "url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156793522"
+  },
+  {
+   "pos": "농림축산식품부 차관",
+   "name": "김종구",
+   "scope": "기준자료 정정 필요. 강형석은 2025년 12월 5일 면직됐고 김종구가 같은 달 후임으로 임명됐다. 조사 기간 중 추가 변동은 못 봤다. 2026년 12월 16일 김종구 현직 확인.",
+   "url": "https://www.mafra.go.kr/home/5374/subview.do",
+   "additionalSources": [
+    {
+     "outlet": "연합뉴스",
+     "date": "2025-12-05",
+     "url": "https://www.yna.co.kr/view/AKR20251205114351001",
+     "title": "李대통령, 농식품부 차관 면직…\"부당권한 행사·부적절 처신\"(종합)"
+    },
+    {
+     "outlet": "연합뉴스",
+     "date": "2025-12-28",
+     "url": "https://www.yna.co.kr/view/AKR20251228028700030",
+     "title": "[프로필] 김종구 농식품부 차관…농업·유통 정통한 농정 관료"
+    },
+    {
+     "outlet": "연합뉴스",
+     "date": "2026-12-16",
+     "url": "https://www.yna.co.kr/view/AKR20261216091000030",
+     "title": "[동정] 김종구 농식품부 차관, 월드푸드테크 서밋 개막식 참석"
+    }
+   ]
+  },
+  {
+   "pos": "산업통상부 차관",
+   "name": "박동일",
+   "scope": "변동 없음 확인. 12월 14일 산업통상부 공식 보도자료.",
+   "url": "https://www.motir.go.kr/attach/down/095a2dda9c864e1d90d751f7668a1117/84d1fc12642a51804c67d0af6856a2a5#page=1"
+  }
+ ],
+ "unknown": [
+  {
+   "pos": "대통령비서실 정책실장",
+   "name": "하준경",
+   "status": "확인 못함",
+   "scope": "11월 13일 청와대 공식 브리핑과 11월 15일 회의 주재까지 확인. 12월 17일 현재 재직 여부를 독립적으로 확인할 자료는 못 봤다.",
+   "sources": [
+    {
+     "outlet": "청와대·대한민국 정책브리핑",
+     "date": "2026-11-13",
+     "url": "https://www.korea.kr/briefing/presidentView.do?newsId=148975722",
+     "title": "이재명 대통령, 자본시장 정책 간담회 후 시민 소통 관련 안귀령 부대변인 서면 브리핑"
+    },
+    {
+     "outlet": "청와대",
+     "date": "2026-11-15",
+     "url": "https://www.president.go.kr/images/2026/11/1794730246085_0_0.pdf#page=1",
+     "title": "청와대 ‘AI활용 부정시험 긴급대책회의’ 개최"
+    }
+   ]
+  },
+  {
+   "pos": "대통령비서실 경제성장수석",
+   "name": "문신학",
+   "status": "확인 못함",
+   "scope": "11월 13일 청와대 공식 브리핑에서 재직 확인. 12월 금융일정 기사에도 등장하지만 사진 설명이어서 12월 현직 확정 근거로 사용하지 않았다.",
+   "sources": [
+    {
+     "outlet": "청와대·대한민국 정책브리핑",
+     "date": "2026-11-13",
+     "url": "https://www.korea.kr/briefing/presidentView.do?newsId=148975722",
+     "title": "이재명 대통령, 자본시장 정책 간담회 후 시민 소통 관련 안귀령 부대변인 서면 브리핑"
+    }
+   ]
+  },
+  {
+   "pos": "청와대 메가프로젝트 보좌관",
+   "name": "이원주",
+   "status": "확인 못함",
+   "scope": "8월 30일 신설 직위 발탁 보도 확인. 조사 기간 중 재직 또는 교체를 확정할 후속 자료는 못 봤다.",
+   "sources": [
+    {
+     "outlet": "연합뉴스",
+     "date": "2026-08-30",
+     "url": "https://www.yna.co.kr/amp/view/AKR20260830028900530",
+     "title": "[프로필] 이원주 靑 메가프로젝트 보좌관…'에너지 전문 관료'"
+    },
+    {
+     "outlet": "ZDNET Korea",
+     "date": "2026-08-30",
+     "url": "https://zdnet.co.kr/view/?no=20260830120649",
+     "title": "'신설' 청와대 메가프로젝트 보좌관에 이원주 기후부 실장"
+    }
+   ]
+  },
+  {
+   "pos": "지방시대위원장",
+   "name": "박정현",
+   "status": "확인 못함",
+   "scope": "기준자료 정정 필요. 김경수는 3월 사의를 표명했고 박정현이 10월 7일 공식 업무를 시작했다. 이미 10월 19일 이전에 교체된 자리다. 12월 17일 현재 추가 변동 여부는 확인 못함.",
+   "sources": [
+    {
+     "outlet": "연합뉴스",
+     "date": "2026-03-04",
+     "url": "https://www.yna.co.kr/view/AKR20260304154300530",
+     "title": "김경수 지방시대위원장, 사의표명…경남지사 출마 수순"
+    },
+    {
+     "outlet": "대통령 직속 지방시대위원회",
+     "date": "2026-10-07",
+     "url": "https://www.balance.go.kr/base/board/read?boardManagementNo=11&boardNo=9774&menuLevel=2&menuNo=40",
+     "title": "박정현 신임 지방시대위원장 첫 출근, 주요 현안점검으로 업무시작"
+    }
+   ]
+  },
+  {
+   "pos": "12월 청와대 조직개편 및 추가 개각",
+   "status": "확인 못함",
+   "scope": "11월 23일 발표된 4개 부처 장관 인선의 12월 후속 절차는 changes에 반영했다. 12월 청와대 비서관 공석 보도와 국가 핵심인프라 안보 TF 가동은 확인했다. 요청한 청와대 4개 직위에 대한 별도 일괄 개편이나 추가 개각 확정 발표는 못 봤다. 관련 보도 전수 확인은 보장할 수 없다.",
+   "sources": [
+    {
+     "outlet": "청와대",
+     "date": "2026-12-02",
+     "url": "https://www.president.go.kr/images/2026/12/1796197483842_0_0.pdf#page=1",
+     "title": "청와대, 「국가 핵심인프라 안보 TF」 본격 가동"
+    },
+    {
+     "outlet": "국민일보",
+     "date": "확인 못함",
+     "url": "https://www.kmib.co.kr/article/20261216502331",
+     "title": "[단독] 靑 비서관 7명, 여전히 공석⋯ 부동산 등 정책 인력도 줄어"
+    },
+    {
+     "outlet": "청와대",
+     "date": "2026-12-10",
+     "url": "https://www.president.go.kr/briefings/NDND0Qlt",
+     "title": "차관(급) 인사 관련 김성완 대변인 서면 브리핑",
+     "scope": "김일동 방위사업청장 임명 발표로 확인. 요청 명단 밖의 직위."
+    }
+   ]
+  },
+  {
+   "pos": "부처 개편·명칭 변경·추가 겸직·임명장 수여",
+   "status": "확인 못함",
+   "scope": "조사 기간 중 요청 명단에 해당하는 부처의 추가 명칭 변경과 별도 조직개편, 장관 임명장 수여식을 확정할 원문은 못 봤다. 주병기 공정거래위원장의 OECD 경쟁위원회 부의장 연임은 unchanged에 별도 기재했다.",
+   "sources": []
+  },
+  {
+   "pos": "조사 범위 및 판정 기준",
+   "status": "조사 한계",
+   "scope": "2026년 10월 20일부터 12월 17일 웹 검색 시점까지 조사했다. 요청한 46개 직위 중 기간 중 변동 확인 6개, 최근 재직 또는 공식 현직 명부 확인 36개, 최신 상태 확인 못함 4개다. unchanged는 각 항목에 명시된 시점의 재직 확인을 뜻하며 기간 전체에 변동이 전혀 없었음을 보증하지 않는다. 일부 자료는 웹 검색에 노출된 원문 발췌 범위에서 확인했다. 로컬 파일은 열거나 수정하지 않았다.",
+   "sources": []
+  }
+ ]
+}
